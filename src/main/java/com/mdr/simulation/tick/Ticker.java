@@ -17,7 +17,7 @@ public abstract class Ticker implements Runnable {
 
     public void setTicksPerSecond(int ticksPerSecond) {
         this.ticksPerSecond = ticksPerSecond;
-        this.tickIntervalNanos = 1000000L / ticksPerSecond;
+        this.tickIntervalNanos = 1_000_000_000L / ticksPerSecond;
     }
 
     public void start() {

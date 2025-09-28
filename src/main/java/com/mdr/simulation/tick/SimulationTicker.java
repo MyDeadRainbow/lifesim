@@ -6,7 +6,9 @@ import java.util.function.Consumer;
 
 public class SimulationTicker extends Ticker {
 
-    public SimulationTicker(int ticksPerSecond) {
+    public static final SimulationTicker instance = new SimulationTicker(60);
+
+    private SimulationTicker(int ticksPerSecond) {
         super(ticksPerSecond);
     }
 

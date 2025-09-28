@@ -5,7 +5,7 @@ import java.util.List;
 
 import javax.swing.JPanel;
 
-import com.mdr.simulation.world.Ground;
+import com.mdr.simulation.world.Terrain;
 import com.mdr.ui.functions.Drawable;
 
 public class LifePanel extends JPanel {
@@ -13,7 +13,7 @@ public class LifePanel extends JPanel {
     private final List<Drawable> drawables;
 
     public LifePanel() {
-        drawables = new ArrayList<>();
+        drawables = new ArrayList<>();        
     }
 
     public void addDrawable(Drawable d) {

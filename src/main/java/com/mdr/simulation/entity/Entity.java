@@ -1,4 +1,4 @@
-package com.mdr.simulation.mob;
+package com.mdr.simulation.entity;
 
 import com.mdr.simulation.functions.Simulatable;
 import com.mdr.ui.functions.Drawable;
@@ -18,8 +18,8 @@ public abstract class Entity implements Drawable, Simulatable {
 
     // public abstract void update(Long deltaTime);
 
-    public void draw(java.awt.Graphics g) {
-        g.setColor(java.awt.Color.RED);
-        g.fillRect(x - width / 2, y - height / 2, width, height);
-    }
+    // public void draw(java.awt.Graphics g) {
+    //     g.setColor(java.awt.Color.RED);
+    //     g.fillRect(x - width / 2, y - height / 2, width, height);
+    // }
 }
